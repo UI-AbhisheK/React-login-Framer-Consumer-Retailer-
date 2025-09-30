@@ -1,0 +1,123 @@
+/* Background Gradient Stars & Forest look (customize for your brand) */
+.login-bg {
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(120deg, #753ec6 0%, #4e2391 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Glass effect container */
+.login-container-glass {
+  background: rgba(255, 255, 255, 0.13);
+  border-radius: 16px;
+  box-shadow: 0 4px 40px rgba(80, 32, 160, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 38px 34px 30px 34px;
+  min-width: 340px;
+  max-width: 92vw;
+}
+
+.login-form-modern h2 {
+  text-align: center;
+  color: #fff;
+  margin-bottom: 34px;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.input-wrapper {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  border-radius: 32px;
+  overflow: hidden;
+  background: rgba(255,255,255,0.10);
+  border: 1.5px solid rgba(255,255,255, 0.16);
+}
+
+.input-wrapper input {
+  border: none;
+  outline: none;
+  padding: 14px 18px;
+  background: transparent;
+  font-size: 1.01rem;
+  width: 90%;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+.input-wrapper .icon {
+  padding: 0 16px;
+  font-size: 1.2rem;
+  color: #fff;
+}
+
+.login-form-modern select {
+  width: 100%;
+  margin: 14px 0 22px 0;
+  padding: 10px 14px;
+  background: rgba(185, 26, 26, 0.1);
+  color: #fff;
+  border-radius: 32px;
+  border: 1.5px solid rgba(255,255,255,0.19);
+  transition: background 0.2s;
+}
+
+.login-form-modern select,
+.login-form-modern option {
+  color: #fff;
+  background: #7239bd;
+}
+
+/* Extras row */
+.extras-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 18px;
+  font-size: 0.97rem;
+  color: #fff;
+}
+
+.extras-row label,
+.extras-row a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 400;
+}
+
+/* Button styles */
+.login-form-modern button {
+  width: 100%;
+  padding: 15px 0;
+  background: #fff;
+  color: #7e3ff2;
+  font-size: 1.18rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 32px;
+  cursor: pointer;
+  margin: 22px 0 12px 0;
+  transition: background 0.2s, color 0.2s;
+  box-shadow: 0 2px 12px rgba(126,63,242,0.07);
+}
+.login-form-modern button:hover {
+  background: #7e3ff2;
+  color: #fff;
+}
+
+.register-row {
+  text-align: center;
+  color: #fff;
+  margin-top: 10px;
+}
+.register-row a {
+  color: #ffe57f;
+  text-decoration: underline;
+  margin-left: 4px;
+}
